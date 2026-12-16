@@ -1,0 +1,6 @@
+name = "doubao-nobel-myers-pecking-order-real-options-skill"
+version = "0.1.0"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
